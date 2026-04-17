@@ -8,6 +8,7 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
   <style>
     .hero-bg { background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://source.unsplash.com/random/1920x1080/?bible,study') center/cover; }
+    .whatsapp-float { position: fixed; bottom: 20px; right: 20px; z-index: 50; }
   </style>
 </head>
 <body class="font-sans bg-black text-white">
@@ -23,10 +24,10 @@
         </div>
       </div>
       <div class="hidden md:flex gap-8 text-lg">
-        <a href="#programs" class="hover:text-amber-400">Programs</a>
-        <a href="#learning" class="hover:text-amber-400">Online Learning</a>
+        <a href="#catalog" class="hover:text-amber-400">Courses</a>
+        <a href="#login" class="hover:text-amber-400">Student Portal</a>
+        <a href="#fees" class="hover:text-amber-400">School Fees</a>
         <a href="#admission" class="hover:text-amber-400">Admission</a>
-        <a href="#contact" class="hover:text-amber-400">Contact</a>
       </div>
     </div>
   </nav>
@@ -37,96 +38,159 @@
       <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6 text-amber-400">
         HEALING WORD<br>MINISTERIAL SEMINARY
       </h1>
-      <p class="text-2xl mb-10">"Training Ministers for the End-Time Harvest"</p>
-      <a href="#learning" class="bg-amber-600 hover:bg-amber-700 px-12 py-5 rounded-full text-xl font-bold">
-        START LEARNING ONLINE →
-      </a>
+      <p class="text-2xl mb-10">Raising Anointed Ministers for the End-Time Harvest</p>
+      <button onclick="showLoginModal()" class="bg-amber-600 hover:bg-amber-700 px-12 py-5 rounded-full text-xl font-bold">
+        ACCESS STUDENT PORTAL
+      </button>
     </div>
   </section>
 
-  <!-- Online Learning Portal -->
-  <section id="learning" class="py-20 bg-gradient-to-b from-black to-amber-950">
+  <!-- Course Catalog -->
+  <section id="catalog" class="py-20 bg-gradient-to-b from-black to-amber-950">
     <div class="max-w-6xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-amber-400">Online Student Portal</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 text-amber-400">Course Catalog & Modules</h2>
 
-      <!-- Video Lessons -->
-      <div class="mb-16">
-        <h3 class="text-3xl font-bold mb-8 flex items-center gap-3"><i class="fas fa-video"></i> Video Lessons</h3>
-        <div class="grid md:grid-cols-2 gap-8">
-          <div class="bg-black p-6 rounded-3xl">
-            <iframe width="100%" height="280" src="https://www.youtube.com/embed/YOUR_VIDEO_ID_HERE" 
-                    title="YouTube video player" frameborder="0" allowfullscreen class="rounded-2xl"></iframe>
-            <p class="mt-4 font-medium">Introduction to Systematic Theology</p>
-          </div>
-          <div class="bg-black p-6 rounded-3xl">
-            <iframe width="100%" height="280" src="https://www.youtube.com/embed/ANOTHER_VIDEO_ID" 
-                    title="YouTube video player" frameborder="0" allowfullscreen class="rounded-2xl"></iframe>
-            <p class="mt-4 font-medium">The Power of Prayer & Fasting</p>
-          </div>
-        </div>
-        <div class="text-center mt-8">
-          <a href="https://youtube.com/@YOUR_CHANNEL" target="_blank" class="text-amber-400 hover:underline text-lg">
-            📺 View Full Playlist →
-          </a>
-        </div>
-      </div>
-
-      <!-- Text Materials -->
-      <div class="mb-16">
-        <h3 class="text-3xl font-bold mb-8 flex items-center gap-3"><i class="fas fa-book"></i> Study Materials & Notes</h3>
-        <div class="grid md:grid-cols-3 gap-6">
-          <a href="YOUR_GOOGLE_DRIVE_LINK" target="_blank" class="block bg-white/10 p-8 rounded-3xl hover:bg-white/20 transition">
-            <i class="fas fa-file-pdf text-4xl mb-4"></i>
-            <p class="font-bold">Certificate - Module 1.pdf</p>
-          </a>
-          <a href="YOUR_GOOGLE_DRIVE_LINK2" target="_blank" class="block bg-white/10 p-8 rounded-3xl hover:bg-white/20 transition">
-            <i class="fas fa-file-pdf text-4xl mb-4"></i>
-            <p class="font-bold">Diploma - Homiletics Notes.pdf</p>
-          </a>
-          <a href="YOUR_GOOGLE_DRIVE_LINK3" target="_blank" class="block bg-white/10 p-8 rounded-3xl hover:bg-white/20 transition">
-            <i class="fas fa-file-pdf text-4xl mb-4"></i>
-            <p class="font-bold">Degree - Church History.pdf</p>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Programs -->
-  <section id="programs" class="py-20 bg-black">
-    <div class="max-w-6xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-amber-400">Our Programs</h2>
       <div class="grid md:grid-cols-3 gap-10">
-        <div class="bg-gradient-to-b from-amber-900 to-black p-10 rounded-3xl">Certificate - 1 Year</div>
-        <div class="bg-gradient-to-b from-amber-900 to-black p-10 rounded-3xl scale-105 shadow-2xl">Diploma - 2 Years</div>
-        <div class="bg-gradient-to-b from-amber-900 to-black p-10 rounded-3xl">Degree (B.Th) - 3-4 Years</div>
+
+        <!-- Certificate -->
+        <div class="bg-zinc-900 p-8 rounded-3xl">
+          <h3 class="text-2xl font-bold text-amber-400 mb-2">Certificate in Biblical Studies</h3>
+          <p class="text-sm text-gray-400 mb-6">Duration: 1 Year • 8 Modules</p>
+          <ul class="space-y-3 text-sm">
+            <li>1. Old Testament Survey</li>
+            <li>2. New Testament Survey</li>
+            <li>3. Principles of Faith & Prayer</li>
+            <li>4. Evangelism & Discipleship</li>
+            <li>5. Christian Ethics</li>
+            <li>6. Holy Spirit & Spiritual Gifts</li>
+            <li>7. Basic Preaching</li>
+            <li>8. Practical Ministry</li>
+          </ul>
+        </div>
+
+        <!-- Diploma -->
+        <div class="bg-zinc-900 p-8 rounded-3xl border-2 border-amber-500 scale-105 shadow-2xl">
+          <h3 class="text-2xl font-bold text-amber-400 mb-2">Diploma in Pastoral Ministry</h3>
+          <p class="text-sm text-gray-400 mb-6">Duration: 2 Years • 12 Modules</p>
+          <ul class="space-y-3 text-sm">
+            <li>1. Advanced Bible Interpretation</li>
+            <li>2. Homiletics (Art of Preaching)</li>
+            <li>3. Pastoral Care & Counseling</li>
+            <li>4. Church Administration</li>
+            <li>5. Healing & Deliverance Ministry</li>
+            <li>6. Leadership & Team Building</li>
+            <li>7. Christian Marriage & Family</li>
+            <li>8. Missions & Church Planting</li>
+          </ul>
+        </div>
+
+        <!-- Degree -->
+        <div class="bg-zinc-900 p-8 rounded-3xl">
+          <h3 class="text-2xl font-bold text-amber-400 mb-2">Bachelor of Theology (B.Th)</h3>
+          <p class="text-sm text-gray-400 mb-6">Duration: 3–4 Years</p>
+          <ul class="space-y-3 text-sm">
+            <li>1. Systematic Theology</li>
+            <li>2. Apostolic & Prophetic Ministry</li>
+            <li>3. Advanced Homiletics</li>
+            <li>4. Research Methodology & Thesis</li>
+            <li>5. Comparative Religions</li>
+            <li>6. Revival History & Church Growth</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Admission -->
-  <section id="admission" class="py-20 bg-gradient-to-b from-amber-950 to-black text-center">
-    <div class="max-w-3xl mx-auto px-6">
-      <h2 class="text-4xl font-bold mb-8">Admission is Open!</h2>
-      <p class="text-xl mb-10">Next Online Intake: May 2026</p>
+  <!-- Advanced Student Login Modal -->
+  <div id="loginModal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-50">
+    <div class="bg-zinc-900 w-full max-w-md p-10 rounded-3xl">
+      <h2 class="text-3xl font-bold text-center text-amber-400 mb-8">Student Portal Login</h2>
+      <input id="studentEmail" type="email" placeholder="Student Email" class="w-full p-4 mb-4 bg-zinc-800 rounded-2xl">
+      <input id="studentPassword" type="password" placeholder="Password" class="w-full p-4 mb-6 bg-zinc-800 rounded-2xl">
       
-      <!-- Google Form Link -->
-      <a href="https://forms.gle/YOUR_GOOGLE_FORM_LINK_HERE" target="_blank" 
-         class="inline-block bg-amber-600 hover:bg-amber-700 px-16 py-6 rounded-full text-2xl font-bold">
-        FILL ADMISSION FORM →
-      </a>
+      <button onclick="loginStudent()" class="w-full bg-amber-600 hover:bg-amber-700 py-4 rounded-2xl font-bold text-lg">
+        SIGN IN
+      </button>
       
-      <p class="mt-8 text-sm opacity-75">Or scan the QR code on WhatsApp</p>
+      <p class="text-center text-xs text-gray-500 mt-6">Demo: Use any email + password "123456"</p>
+      <button onclick="hideLoginModal()" class="mt-6 text-gray-400 w-full">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Student Dashboard -->
+  <div id="dashboard" class="hidden py-20 bg-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex justify-between items-center mb-10">
+        <h2 class="text-4xl font-bold text-amber-400">Welcome Back, Student!</h2>
+        <button onclick="logout()" class="text-red-400 hover:text-red-500">Logout</button>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-900 p-8 rounded-3xl">📚 My Courses (4 Active)</div>
+        <div class="bg-zinc-900 p-8 rounded-3xl">📅 Next Live Class: Friday 8PM</div>
+        <div class="bg-zinc-900 p-8 rounded-3xl">📝 Pending Assignments: 2</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- School Fees -->
+  <section id="fees" class="py-20 bg-gradient-to-b from-amber-950 to-black">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold text-amber-400 mb-12">School Fees & Payment</h2>
+      
+      <div class="bg-zinc-900 p-12 rounded-3xl">
+        <h3 class="text-2xl font-bold mb-8">Payment Details</h3>
+        <div class="space-y-6 text-left max-w-md mx-auto">
+          <div>
+            <p class="font-bold text-amber-400">Mobile Money (MOMO)</p>
+            <p class="text-2xl">0249 224 623</p>
+            <p class="text-sm text-gray-400">Name: Healing Word Ministerial Seminary</p>
+          </div>
+          <div>
+            <p class="font-bold text-amber-400">Bank Transfer</p>
+            <p class="text-sm">Bank: Ecobank Ghana<br>Account Name: Healing Word Ministerial Seminary<br>Account Number: 1234567890</p>
+          </div>
+        </div>
+        <p class="mt-10 text-sm opacity-75">Send proof of payment to 0249 224 623 on WhatsApp</p>
+      </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="py-20 bg-black">
-    <div class="max-w-5xl mx-auto px-6 text-center">
-      <p class="text-2xl mb-4">📞 0249 224 623 / 0541 655 525</p>
-      <p class="text-xl">healingword.seminary@gmail.com</p>
-    </div>
-  </section>
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/233249224623" target="_blank" class="whatsapp-float bg-green-500 hover:bg-green-600 w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
+  <footer class="bg-black py-12 text-center">
+    <p>© 2026 Healing Word Ministerial Seminary • Asofan, Accra, Ghana</p>
+  </footer>
+
+  <script>
+    function showLoginModal() {
+      document.getElementById('loginModal').classList.remove('hidden');
+    }
+
+    function hideLoginModal() {
+      document.getElementById('loginModal').classList.add('hidden');
+    }
+
+    function loginStudent() {
+      const email = document.getElementById('studentEmail').value;
+      const pass = document.getElementById('studentPassword').value;
+      
+      if (email && pass.length >= 4) {
+        hideLoginModal();
+        document.getElementById('dashboard').classList.remove('hidden');
+        window.scrollTo(0, 300);
+      } else {
+        alert("Please enter valid email and password (Demo: any email + 123456)");
+      }
+    }
+
+    function logout() {
+      document.getElementById('dashboard').classList.add('hidden');
+      alert("You have been logged out successfully.");
+    }
+  </script>
 </body>
 </html>
